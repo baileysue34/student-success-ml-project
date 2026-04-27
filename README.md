@@ -16,27 +16,15 @@ Mathematics is cumulative—students who fall behind early often struggle to rec
   - Pass = Final grade (G3) ≥ 10  
   - Fail = Final grade (G3) < 10  
 
-### Key Features:
-- Study time  
-- Number of past failures  
-- Absences  
-- Parental education (Medu, Fedu)  
-- Internet access  
-- Prior grades (G1, G2)
-
 ---
 
 ## 🤖 Methods
-Two machine learning models were used:
+- Logistic Regression  
+- Decision Tree  
 
-- **Logistic Regression**
-  - Chosen for interpretability and binary classification
-- **Decision Tree**
-  - Chosen for capturing nonlinear relationships and rule-based insights
-
-### Model Strategy:
-1. **Full Model** (includes prior grades G1, G2)  
-2. **Early-Warning Model** (excludes prior grades)
+Two approaches:
+- Full model (includes prior grades)
+- Early-warning model (excludes prior grades)
 
 ---
 
@@ -49,47 +37,42 @@ Two machine learning models were used:
 | Logistic Regression (Early) | 0.73 | 0.76 |
 | Decision Tree (Early) | 0.70 | 0.73 |
 
-### Key Insight:
-Models with prior grades perform best, but early-warning models are more useful for intervention.
-
 ---
 
 ## 📊 Visualizations
-Model performance comparisons:
 
-- Accuracy Comparison  
-- ROC-AUC Comparison  
+### Accuracy Comparison
+![Accuracy Chart](accuracy_chart.png)
 
-*(See included graphs in repository)*
+### ROC-AUC Comparison
+![ROC Chart](roc_chart.png)
 
 ---
 
 ## 💡 Key Takeaways
 - Machine learning can accurately predict student success  
-- There is a tradeoff between **accuracy and early intervention**  
-- Early-warning models provide actionable insights despite lower accuracy  
+- Tradeoff between accuracy and early intervention  
+- Early-warning models provide actionable insights  
 
 ---
 
 ## 🏫 Policy Implications
-Schools can use these models to:
 - Identify at-risk students early  
-- Provide targeted tutoring  
-- Monitor attendance and engagement  
+- Provide tutoring and support  
 - Improve resource allocation  
 
 ---
 
 ## 📂 Project Structure
-student-success-ml-project/
-│
-├── Final_Paper.docx
-├── student_success_model.py
-├── presentation.pptx
-├── poster.pptx
-├── accuracy_chart.png
-├── roc_chart.png
-└── README.md
+student-success-ml-project/  
+│  
+├── Final_Paper.docx  
+├── student_success_model.py  
+├── presentation.pptx  
+├── poster.pptx  
+├── accuracy_chart.png  
+├── roc_chart.png  
+└── README.md  
 
 ---
 
@@ -99,6 +82,6 @@ Bailey Reisinger
 ---
 
 ## 🚀 Future Improvements
-- Test additional models (SVM, neural networks)  
-- Incorporate real-time classroom data  
-- Explore fairness and bias in predictions  
+- Try SVM or neural networks  
+- Add real-time student data  
+- Explore fairness in predictions  
