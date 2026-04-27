@@ -81,3 +81,24 @@ Schools can use these models to:
 ---
 
 ## 📂 Project Structure
+student-success-ml-project/
+│
+├── Final_Paper.docx
+├── student_success_model.py
+├── presentation.pptx
+├── poster.pptx
+├── accuracy_chart.png
+├── roc_chart.png
+└── README.md
+
+---
+
+## 👤 Author
+Bailey Reisinger  
+
+---
+
+## 🚀 Future Improvements
+- Test additional models (SVM, neural networks)  
+- Incorporate real-time classroom data  
+- Explore fairness and bias in predictions  
